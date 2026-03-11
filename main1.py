@@ -60,3 +60,24 @@ else:
 
 
 
+
+
+
+students = {}
+for i in range(3):
+    name = input("Talaba ismi: ")
+    grade = int(input("Baho: "))
+    students[name] = grade
+for name, grade in students.items():
+    if grade > 90:
+        natija = "A'lo baho"
+    elif grade > 80:
+        natija = "Yaxshi baho"
+    elif grade > 70:
+        natija = "Qoniqarli"
+    else:
+        natija = "Yomon baho"
+    print(name, "-", natija)
+
+
+
