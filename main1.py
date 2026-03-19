@@ -63,6 +63,21 @@ else:
 
 
 
+print("4. XARIDLAR")
+products = {}
+for i in range(3):
+    name = input("Mahsulot nomi: ")
+    price = float(input("Narxi: "))
+    if price > 100000:
+        price *= 0.9
+    products[name] = price
+
+total = sum(products.values())
+print("Jami:", total)
+
+
+
+
 students = {}
 for i in range(3):
     name = input("Talaba ismi: ")
@@ -80,4 +95,124 @@ for name, grade in students.items():
     print(name, "-", natija)
 
 
+
+
+print("takrorlanmas sonlar")
+list = []
+for i in range(10):
+    list.append(int(input("Son: ")))
+
+sonlar = list(set(list))
+print("Takrorlanmas:", sonlar)
+
+
+
+
+
+print("Juft va toqsonni filtrlash")
+juft = []
+toq = []
+
+for i in range(10):
+    n = int(input("Son: "))
+    if n < 0:
+        continue
+    if n % 2 == 0:
+        juft.append(n)
+    else:
+        toq.append(n)
+
+print("Juft:", juft)
+print("Toq:", toq)
+
+
+
+
+
+
+
+til = input("Biladigan tillar: ").split(",")
+if "Python" in til:
+    print("Siz Python dasturchisiz")
+elif "JavaScript" in til:
+    print("Siz web dasturchisiz")
+else:
+    print("Siz dasturchi emassiz")
+
+
+
+
+
+
+
+print("Chegirma mevalarga")
+products = {
+    "olma": 200000,
+    "banan": 400000,
+    "uzum": 500000
+}
+total = sum(products.values())
+
+if total > 1000000:
+    total *= 0.9
+elif total > 500000:
+    total *= 0.95
+
+print("Jami:", total)
+
+
+
+
+
+
+
+nums = []
+for i in range(10):
+    nums.append(int(input("Son: ")))
+ha = []
+yoq = []
+
+for n in nums:
+    if nums.count(n) > 1:
+        if n not in ha:
+            ha.append(n)
+    else:
+        yoq.append(n)
+print("Takror:", ha)
+print("Takrorlanmagan:", yoq)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+jami = 0
+for i in range(3):
+    narx = int(input(f"{i+1}-mahsulot narxini kiriting: "))
+    jami += narx
+print("Jami narx:", jami)
+if jami > 1000000:
+    chegirma = 10
+    yangi = jami - (jami * chegirma / 100)
+    print(f"{chegirma}% chegirma qo‘llandi")
+elif jami > 500000:
+    chegirma = 5
+    yangi = jami - (jami * chegirma / 100)
+    print(f"{chegirma}% chegirma qo‘llandi")
+else:
+    yangi = jami
+    print("Chegirma yo‘q")
+print("Chegirmadan keyin:", yangi)
 
